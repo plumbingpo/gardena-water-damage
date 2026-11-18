@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gardenarestoration.com/sitemap.xml
